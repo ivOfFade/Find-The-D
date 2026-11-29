@@ -1,7 +1,8 @@
 
 <div align = "center">
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
+---
+
 <img src="./src/ui/logo.png" width="350"><br>
 
 # **Find The D** 
@@ -15,24 +16,24 @@ A Java Swing desktop application for finding, comparing, and managing dormitorie
 
 </div>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
+---
 
 <br>
 
 <div align="center">
 
-<a href="#overview"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Overview](https://img.shields.io/badge/Overview-111845?style=flat-circle)](#overview)</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="#features"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Features](https://img.shields.io/badge/Features-FFFFFF?style=flat-circle)](#features)</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="#java-and-oop-concepts"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![OOP](https://img.shields.io/badge/OOP-111845?style=flat-squacirclere)](#java-and-oop-concepts)</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="#project-structure"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Structure](https://img.shields.io/badge/Structure-FFFFFF?style=flat-circle)](#project-structure)</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="#how-to-run"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Run](https://img.shields.io/badge/Run-111845?style=flat-circle)](#how-to-run)</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="#screenshots"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Screenshots](https://img.shields.io/badge/Screenshots-FFFFFF?style=flat-circle)](#screenshots)</a>  &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="#meet-the-team"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Team](https://img.shields.io/badge/Team-111845?style=flat-circle)](#meet-the-team)</a>
+[![Overview](https://img.shields.io/badge/🏠_Overview-0021ff?style=flat-circle)](#overview)
+[![Features](https://img.shields.io/badge/✨_Features-3346c4?style=flat-circle)](#features)
+[![OOP](https://img.shields.io/badge/💻_OOP-0021ff?style=flat-circle)](#java-and-oop-concepts)
+[![Structure](https://img.shields.io/badge/📂_Structure-3346c4?style=flat-circle)](#project-structure)
 
+[![Run](https://img.shields.io/badge/🚀_Run-0021ff?style=flat-circle)](#how-to-run)
+[![Screenshots](https://img.shields.io/badge/📸_Screenshots-3346c4?style=flat-circle)](#screenshots)
+[![Team](https://img.shields.io/badge/👥_Team-0021ff?style=flat-circle)](#meet-the-team)
 
 </div>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
+---
 
 ## ***Overview***
 
@@ -42,7 +43,7 @@ Sound familiar? Finding a dorm usually means digging through Facebook groups, as
 
 Find The D puts these functions in one application. Tenants can find, compare, and apply for dorms, view their dorm details, and submit complaints. Landlords can post and manage listings, approve tenants, and send announcements. The project is built with Java Swing and applies core object-oriented programming concepts.
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
+
 
 ## ***Features***
 
@@ -86,7 +87,7 @@ Find The D puts these functions in one application. Tenants can find, compare, a
 
 </div>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
+
 
 ##  ***What It Can Do***
 
@@ -101,9 +102,7 @@ Find The D puts these functions in one application. Tenants can find, compare, a
 | **Anonymous Complaints** | Tick the box and the sender is never stored. Not hidden, *never stored*. |
 | **Rock-solid Validation** | Custom exceptions catch bad input before it can cause trouble. |
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 
 
@@ -192,9 +191,7 @@ landlord.postDorm(newDorm);
 
 </details>
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ## ***UI Source Layout***
 
@@ -209,9 +206,7 @@ The Swing interface is organized into Java packages under `src/ui`:
 
 Run the application with `Main` as the main class.
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ## ***Project Structure***
 
@@ -237,9 +232,7 @@ Find-The-D/
 │   └── util/               
 └──  README.md
 ```
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ## ***UML Class Diagram***
  ---
@@ -252,9 +245,7 @@ Find-The-D/
 </div>
 
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ## ***How To Run***
 
@@ -371,9 +362,7 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 -  Announcements only reach the tenants of the posting dorm.
 -  Anonymous complaints never reveal who sent them.
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ## ***Screenshots***
 
@@ -410,18 +399,14 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 | <img src="./docs/screenshots/Landlord3.png" width="450" height="280" alt="Landlord Notification"> | <img src="./docs/screenshots/newdorm.png" width="450" height="280" alt="Landlord Post New Dorm"> |
 ---
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ## Limitations 
 1. **Local data only:** Data lives in the project database and doesn't sync across devices.
 2. **No in-app payments:** Rent and reservation fees are settled directly between tenant and landlord.
 3. **No live chat:** Communication happens through announcements and landlord contact details.
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ##  Future Improvements 
 
@@ -430,9 +415,7 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 - [ ]  Live map search with distance-to-campus sorting
 - [ ]  Email / SMS notifications for announcements and new slots
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ##  ***Meet the Team***
 
@@ -476,9 +459,7 @@ Landlord Frontend & Sketches<br><br>
 
 </div>
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ## ***Acknowledgement***
 
@@ -486,9 +467,7 @@ Landlord Frontend & Sketches<br><br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thanks also to our families, friends, and everyone who tested, tweaked, and cheered us on, and to the late-night coffee that powered our commits. 
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 <div align="center">
 
@@ -505,9 +484,7 @@ This project is created for educational purposes under the Object-Oriented Progr
 
 </div>
 
-<br>
 
-<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 
 
