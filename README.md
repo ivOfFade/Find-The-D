@@ -235,7 +235,7 @@ Find-The-D/
 
 <details>
 
-<summary><b><i> CLICK HERE!! </i></b></summary>
+<summary><b><i> CLICK HERE!! 👈🏻 </i></b></summary>
 
 <br>
 
@@ -269,7 +269,7 @@ Find-The-D/
 
 <details>
 
-<summary><b><i> CLICK HERE!! </i></b></summary>
+<summary><b><i> CLICK HERE!! 👈🏻</i></b></summary>
 
 <br>
 
@@ -383,7 +383,7 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 
 <details>
 
-<summary><b><i> CLICK HERE!! </i></b></summary>
+<summary><b><i> CLICK HERE!! 👈🏻</i></b></summary>
 
 <br>
 
