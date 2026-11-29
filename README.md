@@ -219,10 +219,17 @@ Find-The-D/
 
 ---
 
-### ‼️ UML Class Diagram‼️
-```
-```
+### UML Class Diagram
+ ---
+<div align="center">
+
+<a href="./docs/uml/Updated UML Diagram.png">
+  <img src="./docs/uml/Updated UML Diagram.png" width="800" alt="UML Class Diagram">
+</a>
+
+</div>
 ---
+
 ## How To Run
 
 ### Requirements
@@ -231,7 +238,12 @@ Find-The-D/
 -  A free **[Geoapify](https://myprojects.geoapify.com/)** API key (needed to post a dorm with a Plus Code)
 -  An IDE like **IntelliJ IDEA**, **VS Code**, or **Eclipse**
 
+
+
 ### Setup
+
+---
+
 First, **Clone the repo**
 ```bash
 git clone https://github.com/ivOfFade/Find-The-D.git
@@ -275,6 +287,7 @@ java -cp out Main
 ```
 
 
+---
 
 **Pick your Role**
 
@@ -331,6 +344,7 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 -  The full schema is in `database/schema.sql`.
 -  Announcements only reach the tenants of the posting dorm.
 -  Anonymous complaints never reveal who sent them.
+
 ---
 # Screenshots
 
