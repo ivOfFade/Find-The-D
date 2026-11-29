@@ -232,7 +232,15 @@ Find-The-D/
 
 
 ## ***UML Class Diagram***
+
+<details>
+
+<summary><b><i> CLICK HERE!! </i></b></summary>
+
+<br>
+
  ---
+
 <div align="center">
 
 <a href="./docs/uml/Updated%20UML%20Diagram.png">
@@ -241,7 +249,7 @@ Find-The-D/
 
 </div>
 
-
+</details>
 
 
 ## ***How To Run***
