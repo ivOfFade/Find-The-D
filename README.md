@@ -20,12 +20,12 @@ A Java Swing desktop application for finding, comparing, and managing dormitorie
 
 <div align="center">
 
-[![Overview](https://img.shields.io/badge/🏠_Overview-0021ff?style=flat-circle)](#overview)
-[![Features](https://img.shields.io/badge/✨_Features-3346c4?style=flat-circle)](#features)
-[![OOP](https://img.shields.io/badge/💻_OOP-0021ff?style=flat-circle)](#java-and-oop-concepts)
-[![Structure](https://img.shields.io/badge/📂_Structure-3346c4?style=flat-circle)](#project-structure)
-[![Run](https://img.shields.io/badge/🚀_Run-0021ff?style=flat-circle)](#how-to-run)
-[![Screenshots](https://img.shields.io/badge/📸_Screenshots-3346c4?style=flat-circle)](#screenshots)
+[![Overview](https://img.shields.io/badge/🏠_Overview-0021ff?style=flat-circle)](#overview) &nbsp;&nbsp;
+[![Features](https://img.shields.io/badge/✨_Features-3346c4?style=flat-circle)](#features) &nbsp;&nbsp;
+[![OOP](https://img.shields.io/badge/💻_OOP-0021ff?style=flat-circle)](#java-and-oop-concepts) &nbsp;&nbsp;
+[![Structure](https://img.shields.io/badge/📂_Structure-3346c4?style=flat-circle)](#project-structure) &nbsp;&nbsp;
+[![Run](https://img.shields.io/badge/🚀_Run-0021ff?style=flat-circle)](#how-to-run) &nbsp;&nbsp;
+[![Screenshots](https://img.shields.io/badge/📸_Screenshots-3346c4?style=flat-circle)](#screenshots) &nbsp;&nbsp;
 [![Team](https://img.shields.io/badge/👥_Team-0021ff?style=flat-circle)](#meet-the-team)
 
 </div>
