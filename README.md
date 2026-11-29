@@ -258,6 +258,14 @@ Find-The-D/
 
 ---
 
+<details>
+
+<summary><b><i> CLICK HERE!! </i></b></summary>
+
+<br>
+
+---
+
 First, **Clone the repo**
 ```bash
 git clone https://github.com/ivOfFade/Find-The-D.git
@@ -300,6 +308,7 @@ javac -d out $(find src -name "*.java")
 java -cp out Main
 ```
 
+</details>
 
 ---
 
