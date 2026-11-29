@@ -363,6 +363,12 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 
 ## ***Screenshots***
 
+<details>
+
+<summary><b><i> CLICK HERE!! </i></b></summary>
+
+<br>
+
 <div align="center">
 
 | Role Selection |
@@ -394,6 +400,9 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 | Landlord Notification | Landlord Post New Dorm |
 | :---: | :---: |
 | <img src="./docs/screenshots/Landlord3.png" width="450" height="280" alt="Landlord Notification"> | <img src="./docs/screenshots/newdorm.png" width="450" height="280" alt="Landlord Post New Dorm"> |
+
+</details>
+
 ---
 
 
