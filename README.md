@@ -504,7 +504,7 @@ If it makes even one student's search easier, it did its job.
 
 **DISCLAIMER**
 This project is created for educational purposes under the Object-Oriented Programming course.<br>
-© 2026 Team *Find The D*. All rights reserved.
+**© 2026** Team ***ivOfFade***. All rights reserved.
 
 </div>
 
