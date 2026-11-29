@@ -1,25 +1,40 @@
 
 <div align = "center">
 
----
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 <img src="./src/ui/logo.png" width="350"><br>
 
 # **Find The D** 
-### A Dorm Finding and Management System
+### *A Dorm Finding and Management System*
 A Java Swing desktop application for finding, comparing, and managing dormitories, connecting **tenants** looking for a place to stay with **landlords** who manage dorms.
 
-</div>
 
----
-<div align = "center">
-
-**[🏠 Overview](#overview)&nbsp;&nbsp;&nbsp;&nbsp;· [🏠 Features](#features)&nbsp;&nbsp;&nbsp;&nbsp;· [🏠 OOP](#java-and-oop-concepts)&nbsp;&nbsp;&nbsp;&nbsp;· [🏠 Structure](#project-structure)&nbsp;&nbsp;&nbsp;&nbsp;· [🏠 Run](#how-to-run)&nbsp;&nbsp;&nbsp;&nbsp;· [🏠 Screenshots](#screenshots) · [🏠 Team](#meet-the-team)&nbsp;&nbsp;&nbsp;&nbsp;**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-007ACC?style=flat)
 
 </div>
 
----
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
-# Overview
+<br>
+
+<div align="center">
+
+<a href="#overview"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Overview](https://img.shields.io/badge/Overview-111845?style=flat-circle)](#overview)</a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="#features"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Features](https://img.shields.io/badge/Features-FFFFFF?style=flat-circle)](#features)</a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="#java-and-oop-concepts"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![OOP](https://img.shields.io/badge/OOP-111845?style=flat-squacirclere)](#java-and-oop-concepts)</a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="#project-structure"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Structure](https://img.shields.io/badge/Structure-FFFFFF?style=flat-circle)](#project-structure)</a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="#how-to-run"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Run](https://img.shields.io/badge/Run-111845?style=flat-circle)](#how-to-run)</a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="#screenshots"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Screenshots](https://img.shields.io/badge/Screenshots-FFFFFF?style=flat-circle)](#screenshots)</a>  &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="#meet-the-team"><img src="./src/ui/logo.png" width="16" height="16" alt=""/>[![Team](https://img.shields.io/badge/Team-111845?style=flat-circle)](#meet-the-team)</a>
+
+
+</div>
+
+<hr style="height: 3px; background-color: #ffffff; border: none;">
+
+## ***Overview***
 
 > **"Is this room still available?"**   *"Seen."*  
 
@@ -27,9 +42,9 @@ Sound familiar? Finding a dorm usually means digging through Facebook groups, as
 
 Find The D puts these functions in one application. Tenants can find, compare, and apply for dorms, view their dorm details, and submit complaints. Landlords can post and manage listings, approve tenants, and send announcements. The project is built with Java Swing and applies core object-oriented programming concepts.
 
----
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
-## Features
+## ***Features***
 
 <div align = "center">
 
@@ -71,9 +86,9 @@ Find The D puts these functions in one application. Tenants can find, compare, a
 
 </div>
 
----
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
-##  What It Can Do
+##  ***What It Can Do***
 
 | Feature | The Magic Behind It |
 |:---|:---|
@@ -86,12 +101,14 @@ Find The D puts these functions in one application. Tenants can find, compare, a
 | **Anonymous Complaints** | Tick the box and the sender is never stored. Not hidden, *never stored*. |
 | **Rock-solid Validation** | Custom exceptions catch bad input before it can cause trouble. |
 
----
+<br>
+
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 
----
 
-## Java and OOP concepts
+
+## ***Java and OOP concepts***
 
 <details>
 <summary><b> Core Java Concepts</b></summary>
@@ -175,9 +192,11 @@ landlord.postDorm(newDorm);
 
 </details>
 
+<br>
 
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
-## UI Source Layout
+## ***UI Source Layout***
 
 The Swing interface is organized into Java packages under `src/ui`:
 
@@ -190,9 +209,11 @@ The Swing interface is organized into Java packages under `src/ui`:
 
 Run the application with `Main` as the main class.
 
+<br>
 
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
-## Project Structure
+## ***Project Structure***
 
 ```
 Find-The-D/
@@ -216,21 +237,26 @@ Find-The-D/
 │   └── util/               
 └──  README.md
 ```
+<br>
 
----
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
-### UML Class Diagram
+## ***UML Class Diagram***
  ---
 <div align="center">
 
-<a href="./docs/uml/Updated UML Diagram.png">
-  <img src="./docs/uml/Updated UML Diagram.png" width="800" alt="UML Class Diagram">
+<a href="./docs/uml/Updated%20UML%20Diagram.png">
+  <img src="./docs/uml/Updated%20UML%20Diagram.png" width="800" alt="UML Class Diagram">
 </a>
 
 </div>
----
 
-## How To Run
+
+<br>
+
+<hr style="height: 3px; background-color: #ffffff; border: none;">
+
+## ***How To Run***
 
 ### Requirements
 -  **JDK 17+** installed and on your `PATH`
@@ -289,7 +315,7 @@ java -cp out Main
 
 ---
 
-**Pick your Role**
+### **Pick your Role**
 
 | 🙍 Tenant Path | 🏠 Landlord Path |
 | --- | --- |
@@ -345,8 +371,11 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 -  Announcements only reach the tenants of the posting dorm.
 -  Anonymous complaints never reveal who sent them.
 
----
-# Screenshots
+<br>
+
+<hr style="height: 3px; background-color: #ffffff; border: none;">
+
+## ***Screenshots***
 
 <div align="center">
 
@@ -381,11 +410,18 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 | <img src="./docs/screenshots/Landlord3.png" width="450" height="280" alt="Landlord Notification"> | <img src="./docs/screenshots/newdorm.png" width="450" height="280" alt="Landlord Post New Dorm"> |
 ---
 
+<br>
+
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ## Limitations 
 1. **Local data only:** Data lives in the project database and doesn't sync across devices.
 2. **No in-app payments:** Rent and reservation fees are settled directly between tenant and landlord.
 3. **No live chat:** Communication happens through announcements and landlord contact details.
+
+<br>
+
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 ##  Future Improvements 
 
@@ -394,9 +430,11 @@ When a landlord posts a dorm with a Plus Code, the app asks Geoapify's Places AP
 - [ ]  Live map search with distance-to-campus sorting
 - [ ]  Email / SMS notifications for announcements and new slots
 
----
+<br>
 
-##  Meet the Team
+<hr style="height: 3px; background-color: #ffffff; border: none;">
+
+##  ***Meet the Team***
 
 <div align="center">
 
@@ -438,15 +476,19 @@ Landlord Frontend & Sketches<br><br>
 
 </div>
 
----
+<br>
 
-## *Acknowledgement*
+<hr style="height: 3px; background-color: #ffffff; border: none;">
+
+## ***Acknowledgement***
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A big, heartfelt **thank you** to our Object-Oriented Programming professor, **Ms. Fatima Marie P. Agdon**, for the guidance, patience, and feedback that shaped every class in this project. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thanks also to our families, friends, and everyone who tested, tweaked, and cheered us on, and to the late-night coffee that powered our commits. 
 
----
+<br>
+
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 <div align="center">
 
@@ -462,6 +504,10 @@ This project is created for educational purposes under the Object-Oriented Progr
 © 2026 Team *Find The D*. All rights reserved.
 
 </div>
+
+<br>
+
+<hr style="height: 3px; background-color: #ffffff; border: none;">
 
 
 
