@@ -157,11 +157,14 @@ public class TenantDashboard extends JPanel {
   private void refreshTenantViews() {
     cardsContainer.remove(browseCard);
     cardsContainer.remove(myDormCard);
+    cardsContainer.remove(notificationsCard);
     feedEntries.clear();
     browseCard = createBrowseCardView();
     myDormCard = createMyDormCardView();
+    notificationsCard = createTenantNotificationsCard();
     cardsContainer.add(browseCard, "Browse");
     cardsContainer.add(myDormCard, "MyDorm");
+    cardsContainer.add(notificationsCard, "Notifications");
     linkMyDorm.setVisible(tenant.hasDorm());
     myDormGap.setVisible(tenant.hasDorm());
     Container sidebar = linkMyDorm.getParent();
